@@ -1,0 +1,55 @@
+{
+  "name": "image-to-gif-converter",
+  "version": "1.0.0",
+  "description": "A powerful Node.js library for creating animated GIFs from image collections with customizable dimensions, frame timing, and quality settings",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "controller/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node example.js",
+    "example": "node example.js",
+    "start": "node example.js"
+  },
+  "keywords": [
+    "gif",
+    "images",
+    "converter",
+    "animation",
+    "image-processing",
+    "sharp",
+    "nodejs",
+    "library",
+    "animated-gif",
+    "image-to-gif"
+  ],
+  "author": "Ankush Mehra",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mehraankush/image-to-gif-converter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mehraankush/image-to-gif-converter/issues"
+  },
+  "homepage": "https://github.com/mehraankush/image-to-gif-converter#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "sharp": "^0.33.4",
+    "gif-encoder-2": "^1.0.5"
+  },
+  "peerDependencies": {},
+  "devDependencies": {}
+}
